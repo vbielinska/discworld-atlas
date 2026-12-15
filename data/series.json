@@ -1,0 +1,99 @@
+[
+  {
+    "id": "wizards",
+    "name": "The Wizards",
+    "description": "Stories featuring the wizards of Unseen University, including the reluctant wizard Rincewind.",
+    "image": "",
+    "bookIds": [
+      "the-colour-of-magic",
+      "the-light-fantastic",
+      "sourcery",
+      "eric",
+      "interesting-times",
+      "the-last-continent",
+      "the-last-hero",
+      "unseen-academicals"
+    ]
+  },
+  {
+    "id": "witches",
+    "name": "The Witches",
+    "description": "Stories following the witches of Lancre and their adventures, rivalries and responsibilities.",
+    "image": "",
+    "bookIds": [
+      "equal-rites",
+      "wyrd-sisters",
+      "witches-abroad",
+      "lords-and-ladies",
+      "maskerade",
+      "carpe-jugulum"
+    ]
+  },
+  {
+    "id": "city-watch",
+    "name": "The City Watch",
+    "description": "Crime, justice and civic life in Ankh-Morpork, seen through the officers of the City Watch.",
+    "image": "",
+    "bookIds": [
+      "guards-guards",
+      "men-at-arms",
+      "feet-of-clay",
+      "jingo",
+      "the-fifth-elephant",
+      "night-watch",
+      "thud",
+      "snuff"
+    ]
+  },
+  {
+    "id": "death",
+    "name": "Death",
+    "description": "Stories featuring Death, his family and the people whose lives become entangled with his work.",
+    "image": "",
+    "bookIds": [
+      "mort",
+      "reaper-man",
+      "soul-music",
+      "hogfather",
+      "thief-of-time"
+    ]
+  },
+  {
+    "id": "tiffany",
+    "name": "Tiffany Aching",
+    "description": "A coming-of-age sequence following Tiffany as she learns the craft and responsibilities of witchcraft.",
+    "image": "",
+    "bookIds": [
+      "the-wee-free-men",
+      "a-hat-full-of-sky",
+      "wintersmith",
+      "i-shall-wear-midnight",
+      "the-shepherds-crown"
+    ]
+  },
+  {
+    "id": "moist",
+    "name": "Moist von Lipwig",
+    "description": "Stories following Moist von Lipwig as he takes on the Post Office, the banking system and new technology.",
+    "image": "",
+    "bookIds": [
+      "going-postal",
+      "making-money",
+      "raising-steam"
+    ]
+  },
+  {
+    "id": "standalone",
+    "name": "Standalone Novels",
+    "description": "Discworld novels that are not grouped into one of the main character-based sequences.",
+    "image": "",
+    "bookIds": [
+      "pyramids",
+      "moving-pictures",
+      "small-gods",
+      "the-truth",
+      "the-amazing-maurice",
+      "monstrous-regiment"
+    ]
+  }
+]
