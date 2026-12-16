@@ -5,13 +5,9 @@
     "publicationYear": 1983,
     "publicationOrder": 1,
     "seriesId": "wizards",
-    "cover": "",
+    "cover": "assets/images/rincewind/TheColourOfMagic.webp",
     "description": "Rincewind and Twoflower travel across the Disc, encountering its dangers and peculiarities.",
-    "characters": [
-      "Rincewind",
-      "Twoflower",
-      "The Luggage"
-    ]
+    "characters": ["Rincewind", "Twoflower", "The Luggage"]
   },
   {
     "id": "the-light-fantastic",
@@ -19,13 +15,9 @@
     "publicationYear": 1986,
     "publicationOrder": 2,
     "seriesId": "wizards",
-    "cover": "",
+    "cover": "assets/images/rincewind/TheLightFantastic.webp",
     "description": "Rincewind and Twoflower face a threat to the Disc while the wizards of Unseen University seek a solution.",
-    "characters": [
-      "Rincewind",
-      "Twoflower",
-      "Cohen the Barbarian"
-    ]
+    "characters": ["Rincewind", "Twoflower", "Cohen the Barbarian"]
   },
   {
     "id": "equal-rites",
@@ -33,12 +25,9 @@
     "publicationYear": 1987,
     "publicationOrder": 3,
     "seriesId": "witches",
-    "cover": "",
+    "cover": "assets/images/witches/EqualRites.webp",
     "description": "A young girl with magical ability challenges the traditions that reserve wizardry for men.",
-    "characters": [
-      "Granny Weatherwax",
-      "Eskarina Smith"
-    ]
+    "characters": ["Granny Weatherwax", "Eskarina Smith"]
   },
   {
     "id": "mort",
@@ -46,14 +35,9 @@
     "publicationYear": 1987,
     "publicationOrder": 4,
     "seriesId": "death",
-    "cover": "",
+    "cover": "assets/images/death/Mort.webp",
     "description": "A farm boy becomes Death’s apprentice and discovers that interfering with fate has consequences.",
-    "characters": [
-      "Mort",
-      "Death",
-      "Ysabell",
-      "Albert"
-    ]
+    "characters": ["Mort", "Death", "Ysabell", "Albert"]
   },
   {
     "id": "sourcery",
@@ -61,13 +45,9 @@
     "publicationYear": 1988,
     "publicationOrder": 5,
     "seriesId": "wizards",
-    "cover": "",
+    "cover": "assets/images/rincewind/Sourcery.webp",
     "description": "The arrival of a powerful young sourcerer threatens the balance of magic on the Disc.",
-    "characters": [
-      "Rincewind",
-      "Coin",
-      "The Librarian"
-    ]
+    "characters": ["Rincewind", "Coin", "The Librarian"]
   },
   {
     "id": "wyrd-sisters",
@@ -75,13 +55,9 @@
     "publicationYear": 1988,
     "publicationOrder": 6,
     "seriesId": "witches",
-    "cover": "",
+    "cover": "assets/images/witches/WyrdSisters.webp",
     "description": "Three witches become involved in the fate of a kingdom after a royal murder.",
-    "characters": [
-      "Granny Weatherwax",
-      "Nanny Ogg",
-      "Magrat Garlick"
-    ]
+    "characters": ["Granny Weatherwax", "Nanny Ogg", "Magrat Garlick"]
   },
   {
     "id": "pyramids",
@@ -89,12 +65,9 @@
     "publicationYear": 1989,
     "publicationOrder": 7,
     "seriesId": "standalone",
-    "cover": "",
+    "cover": "assets/images/standalone/Pyramids.webp",
     "description": "A young assassin returns home to find his kingdom transformed by the consequences of his education.",
-    "characters": [
-      "Teppic",
-      "Dios"
-    ]
+    "characters": ["Teppic", "Dios"]
   },
   {
     "id": "guards-guards",
@@ -102,13 +75,9 @@
     "publicationYear": 1989,
     "publicationOrder": 8,
     "seriesId": "city-watch",
-    "cover": "",
+    "cover": "assets/images/watch/GuardsGuards.webp",
     "description": "The ineffectual Night Watch must confront a secret society attempting to bring a dragon to Ankh-Morpork.",
-    "characters": [
-      "Sam Vimes",
-      "Carrot Ironfoundersson",
-      "Lady Sybil Ramkin"
-    ]
+    "characters": ["Sam Vimes", "Carrot Ironfoundersson", "Lady Sybil Ramkin"]
   },
   {
     "id": "eric",
@@ -116,13 +85,9 @@
     "publicationYear": 1990,
     "publicationOrder": 9,
     "seriesId": "wizards",
-    "cover": "",
+    "cover": "assets/images/rincewind/Eric.webp",
     "description": "Rincewind is summoned by an ambitious young demonologist and dragged through a series of dangerous wishes.",
-    "characters": [
-      "Rincewind",
-      "Eric",
-      "The Luggage"
-    ]
+    "characters": ["Rincewind", "Eric", "The Luggage"]
   },
   {
     "id": "moving-pictures",
@@ -130,13 +95,9 @@
     "publicationYear": 1990,
     "publicationOrder": 10,
     "seriesId": "standalone",
-    "cover": "",
+    "cover": "assets/images/standalone/MovingPictures.webp",
     "description": "A new form of entertainment arrives in Ankh-Morpork and draws people into the strange power of the silver screen.",
-    "characters": [
-      "Victor Tugelbend",
-      "The Librarian",
-      "Gaspode"
-    ]
+    "characters": ["Victor Tugelbend", "The Librarian", "Gaspode"]
   },
   {
     "id": "reaper-man",
@@ -144,13 +105,9 @@
     "publicationYear": 1991,
     "publicationOrder": 11,
     "seriesId": "death",
-    "cover": "",
+    "cover": "assets/images/death/ReaperMan.webp",
     "description": "When Death is given time off, the consequences unsettle both the living and the dead.",
-    "characters": [
-      "Death",
-      "Windle Poons",
-      "Ludmilla Cake"
-    ]
+    "characters": ["Death", "Windle Poons", "Ludmilla Cake"]
   },
   {
     "id": "witches-abroad",
@@ -158,13 +115,9 @@
     "publicationYear": 1991,
     "publicationOrder": 12,
     "seriesId": "witches",
-    "cover": "",
+    "cover": "assets/images/witches/WitchesAbroad.webp",
     "description": "Three witches travel abroad to prevent a fairy-tale ending from being imposed on an unsuspecting kingdom.",
-    "characters": [
-      "Granny Weatherwax",
-      "Nanny Ogg",
-      "Magrat Garlick"
-    ]
+    "characters": ["Granny Weatherwax", "Nanny Ogg", "Magrat Garlick"]
   },
   {
     "id": "small-gods",
@@ -172,13 +125,9 @@
     "publicationYear": 1992,
     "publicationOrder": 13,
     "seriesId": "standalone",
-    "cover": "",
+    "cover": "assets/images/standalone/SmallGods.webp",
     "description": "A novice discovers that his powerful god has returned in a very unexpected form.",
-    "characters": [
-      "Brutha",
-      "Om",
-      "Vorbis"
-    ]
+    "characters": ["Brutha", "Om", "Vorbis"]
   },
   {
     "id": "lords-and-ladies",
@@ -186,13 +135,9 @@
     "publicationYear": 1992,
     "publicationOrder": 14,
     "seriesId": "witches",
-    "cover": "",
+    "cover": "assets/images/witches/LordsAndLadies.webp",
     "description": "The witches of Lancre face the return of the dangerous and beautiful elves.",
-    "characters": [
-      "Granny Weatherwax",
-      "Nanny Ogg",
-      "Magrat Garlick"
-    ]
+    "characters": ["Granny Weatherwax", "Nanny Ogg", "Magrat Garlick"]
   },
   {
     "id": "men-at-arms",
@@ -200,14 +145,9 @@
     "publicationYear": 1993,
     "publicationOrder": 15,
     "seriesId": "city-watch",
-    "cover": "",
+    "cover": "assets/images/watch/MenAtArms.webp",
     "description": "The City Watch expands its ranks while investigating a murder and a powerful weapon.",
-    "characters": [
-      "Sam Vimes",
-      "Carrot Ironfoundersson",
-      "Angua",
-      "Edward d'Eath"
-    ]
+    "characters": ["Sam Vimes", "Carrot Ironfoundersson", "Angua", "Edward d'Eath"]
   },
   {
     "id": "soul-music",
@@ -215,13 +155,9 @@
     "publicationYear": 1994,
     "publicationOrder": 16,
     "seriesId": "death",
-    "cover": "",
+    "cover": "assets/images/death/SoulMusic.webp",
     "description": "A new musical craze sweeps Ankh-Morpork while Death’s granddaughter tries to keep things under control.",
-    "characters": [
-      "Susan Sto Helit",
-      "Death",
-      "Imp y Celyn"
-    ]
+    "characters": ["Susan Sto Helit", "Death", "Imp y Celyn"]
   },
   {
     "id": "interesting-times",
@@ -229,13 +165,9 @@
     "publicationYear": 1994,
     "publicationOrder": 17,
     "seriesId": "wizards",
-    "cover": "",
+    "cover": "assets/images/rincewind/InterestingTimes.webp",
     "description": "Rincewind is sent to the Agatean Empire, where revolution and an old prophecy are stirring.",
-    "characters": [
-      "Rincewind",
-      "Cohen the Barbarian",
-      "Twoflower"
-    ]
+    "characters": ["Rincewind", "Cohen the Barbarian", "Twoflower"]
   },
   {
     "id": "maskerade",
@@ -243,13 +175,9 @@
     "publicationYear": 1995,
     "publicationOrder": 18,
     "seriesId": "witches",
-    "cover": "",
+    "cover": "assets/images/witches/Maskerade.webp",
     "description": "The witches investigate strange events at the Ankh-Morpork Opera House.",
-    "characters": [
-      "Granny Weatherwax",
-      "Nanny Ogg",
-      "Agnes Nitt"
-    ]
+    "characters": ["Granny Weatherwax", "Nanny Ogg", "Agnes Nitt"]
   },
   {
     "id": "feet-of-clay",
@@ -257,14 +185,9 @@
     "publicationYear": 1996,
     "publicationOrder": 19,
     "seriesId": "city-watch",
-    "cover": "",
+    "cover": "assets/images/watch/FeetOfClay.webp",
     "description": "The Watch investigates mysterious deaths and a plot involving the golems of Ankh-Morpork.",
-    "characters": [
-      "Sam Vimes",
-      "Carrot Ironfoundersson",
-      "Angua",
-      "Dorfl"
-    ]
+    "characters": ["Sam Vimes", "Carrot Ironfoundersson", "Angua", "Dorfl"]
   },
   {
     "id": "hogfather",
@@ -272,13 +195,9 @@
     "publicationYear": 1996,
     "publicationOrder": 20,
     "seriesId": "death",
-    "cover": "",
+    "cover": "assets/images/death/Hogfather.webp",
     "description": "When the Hogfather disappears, Death and Susan must preserve the traditions that keep belief alive.",
-    "characters": [
-      "Susan Sto Helit",
-      "Death",
-      "Albert"
-    ]
+    "characters": ["Susan Sto Helit", "Death", "Albert"]
   },
   {
     "id": "jingo",
@@ -286,13 +205,9 @@
     "publicationYear": 1997,
     "publicationOrder": 21,
     "seriesId": "city-watch",
-    "cover": "",
+    "cover": "assets/images/watch/Jingo.webp",
     "description": "A diplomatic crisis over a newly emerged island threatens to turn rivalry between nations into war.",
-    "characters": [
-      "Sam Vimes",
-      "Carrot Ironfoundersson",
-      "Lord Vetinari"
-    ]
+    "characters": ["Sam Vimes", "Carrot Ironfoundersson", "Lord Vetinari"]
   },
   {
     "id": "the-last-continent",
@@ -300,13 +215,9 @@
     "publicationYear": 1998,
     "publicationOrder": 22,
     "seriesId": "wizards",
-    "cover": "",
+    "cover": "assets/images/rincewind/TheLastContinent.webp",
     "description": "Rincewind finds himself in a distant, drought-stricken land with an unusual connection to the wizards.",
-    "characters": [
-      "Rincewind",
-      "Mustrum Ridcully",
-      "The Librarian"
-    ]
+    "characters": ["Rincewind", "Mustrum Ridcully", "The Librarian"]
   },
   {
     "id": "carpe-jugulum",
@@ -314,14 +225,9 @@
     "publicationYear": 1998,
     "publicationOrder": 23,
     "seriesId": "witches",
-    "cover": "",
+    "cover": "assets/images/witches/CarpeJugulum.webp",
     "description": "The witches of Lancre confront a family of vampires determined to modernise their ways.",
-    "characters": [
-      "Granny Weatherwax",
-      "Nanny Ogg",
-      "Magrat Garlick",
-      "Agnes Nitt"
-    ]
+    "characters": ["Granny Weatherwax", "Nanny Ogg", "Magrat Garlick", "Agnes Nitt"]
   },
   {
     "id": "the-fifth-elephant",
@@ -329,14 +235,9 @@
     "publicationYear": 1999,
     "publicationOrder": 24,
     "seriesId": "city-watch",
-    "cover": "",
+    "cover": "assets/images/watch/TheFifthElephant.webp",
     "description": "Sam Vimes travels to Überwald on a diplomatic mission that becomes a murder investigation.",
-    "characters": [
-      "Sam Vimes",
-      "Angua",
-      "Carrot Ironfoundersson",
-      "Cheery Littlebottom"
-    ]
+    "characters": ["Sam Vimes", "Angua", "Carrot Ironfoundersson", "Cheery Littlebottom"]
   },
   {
     "id": "the-truth",
@@ -344,13 +245,9 @@
     "publicationYear": 2000,
     "publicationOrder": 25,
     "seriesId": "standalone",
-    "cover": "",
+    "cover": "assets/images/standalone/TheTruth.webp",
     "description": "A young journalist establishes Ankh-Morpork’s first newspaper and discovers the risks of publishing the truth.",
-    "characters": [
-      "William de Worde",
-      "Sacharissa Cripslock",
-      "Otto Chriek"
-    ]
+    "characters": ["William de Worde", "Sacharissa Cripslock", "Otto Chriek"]
   },
   {
     "id": "thief-of-time",
@@ -358,14 +255,9 @@
     "publicationYear": 2001,
     "publicationOrder": 26,
     "seriesId": "death",
-    "cover": "",
+    "cover": "assets/images/death/TheThiefOfTime.webp",
     "description": "A clockmaker’s extraordinary creation threatens time itself, drawing Susan and the History Monks into the crisis.",
-    "characters": [
-      "Susan Sto Helit",
-      "Lobsang Ludd",
-      "Lu-Tze",
-      "Death"
-    ]
+    "characters": ["Susan Sto Helit", "Lobsang Ludd", "Lu-Tze", "Death"]
   },
   {
     "id": "the-last-hero",
@@ -373,13 +265,9 @@
     "publicationYear": 2001,
     "publicationOrder": 27,
     "seriesId": "wizards",
-    "cover": "",
+    "cover": "assets/images/rincewind/TheLastHero.webp",
     "description": "Cohen the Barbarian and his Silver Horde set out on a final quest that could threaten the world.",
-    "characters": [
-      "Cohen the Barbarian",
-      "Rincewind",
-      "Leonard of Quirm"
-    ]
+    "characters": ["Cohen the Barbarian", "Rincewind", "Leonard of Quirm"]
   },
   {
     "id": "the-amazing-maurice",
@@ -387,14 +275,9 @@
     "publicationYear": 2001,
     "publicationOrder": 28,
     "seriesId": "standalone",
-    "cover": "",
+    "cover": "assets/images/standalone/TheAmazingMaurice.webp",
     "description": "A clever cat, an educated rat clan and a boy with a pipe play a dangerous version of a familiar con.",
-    "characters": [
-      "Maurice",
-      "Keith",
-      "Malicia",
-      "Darktan"
-    ]
+    "characters": ["Maurice", "Keith", "Malicia", "Darktan"]
   },
   {
     "id": "night-watch",
@@ -402,13 +285,9 @@
     "publicationYear": 2002,
     "publicationOrder": 29,
     "seriesId": "city-watch",
-    "cover": "",
+    "cover": "assets/images/watch/NightWatch.webp",
     "description": "Sam Vimes is thrown into the past, where he must navigate a revolution and confront his own history.",
-    "characters": [
-      "Sam Vimes",
-      "John Keel",
-      "Young Sam"
-    ]
+    "characters": ["Sam Vimes", "John Keel", "Young Sam"]
   },
   {
     "id": "the-wee-free-men",
@@ -416,13 +295,9 @@
     "publicationYear": 2003,
     "publicationOrder": 30,
     "seriesId": "tiffany",
-    "cover": "",
+    "cover": "assets/images/tiffany/TheWeeFreeMen.webp",
     "description": "A young witch-in-training enters the land of the Faerie and sets out to rescue her younger brother.",
-    "characters": [
-      "Tiffany Aching",
-      "The Nac Mac Feegle",
-      "Granny Aching"
-    ]
+    "characters": ["Tiffany Aching", "The Nac Mac Feegle", "Granny Aching"]
   },
   {
     "id": "monstrous-regiment",
@@ -430,13 +305,9 @@
     "publicationYear": 2003,
     "publicationOrder": 31,
     "seriesId": "standalone",
-    "cover": "",
+    "cover": "assets/images/standalone/MonstrousRegiment.webp",
     "description": "A young woman disguises herself as a man to join the army and search for her missing brother.",
-    "characters": [
-      "Polly Perks",
-      "Maladict",
-      "Jackrum"
-    ]
+    "characters": ["Polly Perks", "Maladict", "Jackrum"]
   },
   {
     "id": "a-hat-full-of-sky",
@@ -444,14 +315,9 @@
     "publicationYear": 2004,
     "publicationOrder": 32,
     "seriesId": "tiffany",
-    "cover": "",
+    "cover": "assets/images/tiffany/AHatFullOfSky.webp",
     "description": "Tiffany continues her witch training and encounters a dangerous creature that can take over a person’s mind.",
-    "characters": [
-      "Tiffany Aching",
-      "Miss Level",
-      "Annagramma Hawkin",
-      "The Nac Mac Feegle"
-    ]
+    "characters": ["Tiffany Aching", "Miss Level", "Annagramma Hawkin", "The Nac Mac Feegle"]
   },
   {
     "id": "going-postal",
@@ -459,13 +325,9 @@
     "publicationYear": 2004,
     "publicationOrder": 33,
     "seriesId": "moist",
-    "cover": "",
+    "cover": "assets/images/moist/GoingPostal.webp",
     "description": "A convicted con artist is given the task of reviving the failing Ankh-Morpork Post Office.",
-    "characters": [
-      "Moist von Lipwig",
-      "Adora Belle Dearheart",
-      "Reacher Gilt"
-    ]
+    "characters": ["Moist von Lipwig", "Adora Belle Dearheart", "Reacher Gilt"]
   },
   {
     "id": "thud",
@@ -473,14 +335,9 @@
     "publicationYear": 2005,
     "publicationOrder": 34,
     "seriesId": "city-watch",
-    "cover": "",
+    "cover": "assets/images/watch/Thud.webp",
     "description": "A murder connected to an ancient conflict threatens the fragile peace between dwarfs and trolls.",
-    "characters": [
-      "Sam Vimes",
-      "Angua",
-      "Carrot Ironfoundersson",
-      "Cheery Littlebottom"
-    ]
+    "characters": ["Sam Vimes", "Angua", "Carrot Ironfoundersson", "Cheery Littlebottom"]
   },
   {
     "id": "wintersmith",
@@ -488,13 +345,9 @@
     "publicationYear": 2006,
     "publicationOrder": 35,
     "seriesId": "tiffany",
-    "cover": "",
+    "cover": "assets/images/tiffany/Wintersmith.webp",
     "description": "Tiffany disrupts a seasonal ritual and attracts the attention of the elemental Wintersmith.",
-    "characters": [
-      "Tiffany Aching",
-      "The Wintersmith",
-      "Granny Weatherwax"
-    ]
+    "characters": ["Tiffany Aching", "The Wintersmith", "Granny Weatherwax"]
   },
   {
     "id": "making-money",
@@ -502,13 +355,9 @@
     "publicationYear": 2007,
     "publicationOrder": 36,
     "seriesId": "moist",
-    "cover": "",
+    "cover": "assets/images/moist/MakingMoney.webp",
     "description": "Moist von Lipwig is persuaded to take charge of the Royal Mint and the city’s troubled banking system.",
-    "characters": [
-      "Moist von Lipwig",
-      "Adora Belle Dearheart",
-      "Gladys"
-    ]
+    "characters": ["Moist von Lipwig", "Adora Belle Dearheart", "Gladys"]
   },
   {
     "id": "unseen-academicals",
@@ -516,13 +365,9 @@
     "publicationYear": 2009,
     "publicationOrder": 37,
     "seriesId": "wizards",
-    "cover": "",
+    "cover": "assets/images/rincewind/UnseenAcademicals.webp",
     "description": "The wizards of Unseen University become involved in the world of professional football.",
-    "characters": [
-      "Mustrum Ridcully",
-      "Ponder Stibbons",
-      "The Librarian"
-    ]
+    "characters": ["Mustrum Ridcully", "Ponder Stibbons", "The Librarian"]
   },
   {
     "id": "i-shall-wear-midnight",
@@ -530,13 +375,9 @@
     "publicationYear": 2010,
     "publicationOrder": 38,
     "seriesId": "tiffany",
-    "cover": "",
+    "cover": "assets/images/tiffany/IShallWearMidnight.webp",
     "description": "Tiffany faces prejudice and political unrest while protecting her community as a young witch.",
-    "characters": [
-      "Tiffany Aching",
-      "Granny Weatherwax",
-      "The Nac Mac Feegle"
-    ]
+    "characters": ["Tiffany Aching", "Granny Weatherwax", "The Nac Mac Feegle"]
   },
   {
     "id": "snuff",
@@ -544,13 +385,9 @@
     "publicationYear": 2011,
     "publicationOrder": 39,
     "seriesId": "city-watch",
-    "cover": "",
+    "cover": "assets/images/watch/Snuff.webp",
     "description": "Sam Vimes takes a countryside holiday that exposes a crime against a vulnerable community.",
-    "characters": [
-      "Sam Vimes",
-      "Lady Sybil Ramkin",
-      "Willikins"
-    ]
+    "characters": ["Sam Vimes", "Lady Sybil Ramkin", "Willikins"]
   },
   {
     "id": "raising-steam",
@@ -558,13 +395,9 @@
     "publicationYear": 2013,
     "publicationOrder": 40,
     "seriesId": "moist",
-    "cover": "",
+    "cover": "assets/images/moist/RaisingSteam.webp",
     "description": "The arrival of the railway transforms the Disc and gives Moist von Lipwig a new challenge.",
-    "characters": [
-      "Moist von Lipwig",
-      "Dick Simnel",
-      "Harry King"
-    ]
+    "characters": ["Moist von Lipwig", "Dick Simnel", "Harry King"]
   },
   {
     "id": "the-shepherds-crown",
@@ -572,12 +405,8 @@
     "publicationYear": 2015,
     "publicationOrder": 41,
     "seriesId": "tiffany",
-    "cover": "",
+    "cover": "assets/images/tiffany/TheShepherdsCrown.webp",
     "description": "Tiffany Aching faces a new threat to the Chalk and takes on greater responsibilities among the witches.",
-    "characters": [
-      "Tiffany Aching",
-      "Granny Weatherwax",
-      "The Nac Mac Feegle"
-    ]
+    "characters": ["Tiffany Aching", "Granny Weatherwax", "The Nac Mac Feegle"]
   }
 ]
