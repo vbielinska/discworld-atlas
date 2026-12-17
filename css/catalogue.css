@@ -1,0 +1,25 @@
+/* Catalogue layout */
+
+#catalogue {
+    display: flex;
+    flex-direction: column;
+    gap: 3rem;
+}
+
+/* Series section */
+
+.series-section {
+    width: 100%;
+}
+
+.series-title {
+    margin-bottom: 1.5rem;
+}
+
+/* Books grid */
+
+.books-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+    gap: 1.5rem;
+}

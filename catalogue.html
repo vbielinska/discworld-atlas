@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Explore the books of Terry Pratchett's Discworld series.">
+    <title>Discworld Atlas | Book Catalogue</title>
+    <link rel="stylesheet" href="css/catalogue.css">
+</head>
+
+<body>
+
+    <header>
+        <a href="index.html">Discworld Atlas</a>
+        <h1>Book Catalogue</h1>
+        <p>Explore the books of the Discworld universe.</p>
+    </header>
+
+    <main>
+        <template id="series-template">
+        <section class="series-section">
+            <h2 class="series-title"></h2>
+            <p class="series-description"></p>
+            <div class="books-grid"></div>
+        </section>
+        </template>
+    </main>
+
+    <dialog id="book-dialog" aria-labelledby="dialog-title">
+
+        <button type="button" id="close-dialog" aria-label="Close dialog">
+            Close
+        </button>
+
+        <div id="dialog-content">
+
+            <img id="dialog-cover" src="" alt="">
+
+            <div>
+                <h2 id="dialog-title"></h2>
+                <p id="dialog-year"></p>
+                <p id="dialog-series"></p>
+
+                <section>
+                    <h3>Description</h3>
+                    <p id="dialog-description"></p>
+                </section>
+
+                <section>
+                    <h3>Characters</h3>
+                    <ul id="dialog-characters"></ul>
+                </section>
+            </div>
+
+        </div>
+
+    </dialog>
+    <script src="js/catalogue.js" defer></script>
+</body>
+
+</html>
